@@ -1,0 +1,462 @@
+{
+  "subject_wise": {
+    "Mathematics": [
+      {
+        "question_number": 1,
+        "text": "Q1. Let\nbe a G.P. of increasing positive terms. If\nand\n, then\nis equal to:\n(1)\n(2)\n(3)\n(4)",
+        "answer": 4
+      },
+      {
+        "question_number": 2,
+        "text": "Q2. Let\nbe the solution of the differential equation\n. If\n, then\nis :\n(1)\n(2)\n(3)\n(4)",
+        "answer": 3
+      },
+      {
+        "question_number": 3,
+        "text": "Q3. Two balls are selected at random one by one without replacement from a bag containing 4 white and 6 black\nballs. If the probability that the first selected ball is black, given that the second selected ball is also black, is\n,\nwhere\n, then\nis equal to :\n(1)\n(2)\n(3)\n(4)",
+        "answer": 2
+      },
+      {
+        "question_number": 4,
+        "text": "Q4. The product of all solutions of the equation\n, is :\n(1)\n(2)\n(3)\n(4) e",
+        "answer": 1
+      },
+      {
+        "question_number": 5,
+        "text": "Q5. Let the triangle PQR be the image of the triangle with vertices\nand\nin the line\n. If\nthe centroid of\nis the point\n, then\nis equal to :\n(1)\n(2)\n(3)\n(4)",
+        "answer": 4
+      },
+      {
+        "question_number": 6,
+        "text": "Q6. Let for\nand\n. Then\nis equal to :\n(1)\n(2)\n(3)\n(4)",
+        "answer": 2
+      },
+      {
+        "question_number": 7,
+        "text": "Q7. Let the parabola\n, meet the coordinate axes at the points\nand R . If the circle C with centre\nat\npasses through the points\nand , then the area of\nis :\n(1)\n(2)\n(3)\n(4)",
+        "answer": 3
+      },
+      {
+        "question_number": 8,
+        "text": "Q8. Let\nand\nbe two lines. Then which of the following points lies\non the line of the shortest distance between\nand\n?\n(1)\n(2)\n(3)\n(4)",
+        "answer": 1
+      },
+      {
+        "question_number": 9,
+        "text": "Q9. Let\nbe a real differentiable function such that\nand\nfor all\n. Then\nis equal to :\n(1)\n(2)\n(3)\n(4)",
+        "answer": 1
+      },
+      {
+        "question_number": 10,
+        "text": "Q10.From all the English alphabets, five letters are chosen and are arranged in alphabetical order. The total number\nof ways, in which the middle letter is ' M ', is :\na1, a2, a3, \u2026\na1a5 = 28\na2 + a4 = 29\na6\n628\n812\n526\n784\nx = x(y)\ny2\u00a0dx + (x \u22121\ny )dy = 0\nx(1) = 1\nx ( 1\n2 )\n1\n2 + e\n3 + e\n3 \u2212e\n3\n2 + e\nm\nn\ngcd(m, n) = 1\nm + n\n4\n14\n13\n11\ne5(loge x)2+3 = x8, x > 0\ne8/5\ne6/5\ne2\n(1, 3), (3, 1)\n(2, 4)\nx + 2y = 2\n\u25b3PQR\n(\u03b1, \u03b2)\n15(\u03b1 \u2212\u03b2)\n19\n24\n21\n22\nf(x) = 7 tan8 x + 7 tan6 x \u22123 tan4 x \u22123 tan2 x,\nI1 = \u222b\u03c0/4\n0\nf(x)dx\nI2 = \u222b\u03c0/4\n0\nxf(x)dx\n7I1 + 12I2\n2\n1\n2\u03c0\n\u03c0\ny = x2 + px \u22123\nP, Q\n(\u22121, \u22121)\nP, Q\nR\n\u25b3PQR\n7\n4\n6\n5\nL1 : x\u22121\n2\n= y\u22122\n3\n= z\u22123\n4\nL2 : x\u22122\n3\n= y\u22124\n4\n= z\u22125\n5\nL1\nL2\n( 14\n3 , \u22123, 22\n3 )\n(\u22125\n3 , \u22127, 1)\n(2, 3, 1\n3 )\n( 8\n3 , \u22121, 1\n3 )\nf(x)\nf(0) = 1\nf(x + y) = f(x)f \u2032(y) + f \u2032(x)f(y)\nx, y \u2208R\n\u2211100\nn=1 loge f(n)\n2525\n5220\n2384\n2406\n(1)\n(2)\n(3)\n(4)",
+        "answer": 1
+      },
+      {
+        "question_number": 11,
+        "text": "Q11.Using the principal values of the inverse trigonometric functions, the sum of the maximum and the minimum\nvalues of\nis :\n(1)\n(2)\n(3)\n(4)",
+        "answer": 2
+      },
+      {
+        "question_number": 12,
+        "text": "Q12.Let\nbe a twice differentiable function such that\nfor all\n. If\nand  satisfies\n,\n, then the area of the region\nis:\n(1)\n(2)\n(3)\n(4)",
+        "answer": 1
+      },
+      {
+        "question_number": 13,
+        "text": "Q13.The area of the region, inside the circle\nand outside the parabola\nis :\n(1)\n(2)\n(3)\n(4)",
+        "answer": 2
+      },
+      {
+        "question_number": 14,
+        "text": "Q14.Let the foci of a hyperbola be\nand\n. If it passes through the point\n, then the length of its\nlatus-rectum is :\n(1)\n(2)\n(3)\n(4)",
+        "answer": 4
+      },
+      {
+        "question_number": 15,
+        "text": "Q15.If\n, then\nis equal to :\n(1)\n(2)\n(3)\n(4)",
+        "answer": 2
+      },
+      {
+        "question_number": 16,
+        "text": "Q16.A coin is tossed three times. Let\ndenote the number of times a tail follows a head. If  and\ndenote the\nmean and variance of\n, then the value of\nis :\n(1)\n(2)\n(3)\n(4)",
+        "answer": 4
+      },
+      {
+        "question_number": 17,
+        "text": "Q17.The number of non-empty equivalence relations on the set\nis :\n(1)\n(2)\n(3)\n(4)",
+        "answer": 2
+      },
+      {
+        "question_number": 18,
+        "text": "Q18.A circle  of radius 2 lies in the second quadrant and touches both the coordinate axes. Let  be the radius of a\ncircle that has centre at the point\nand intersects the circle  at exactly two points. If the set of all\npossible values of r is the interval\n, then\nis equal to :\n(1)\n(2)\n(3)\n(4)",
+        "answer": 2
+      },
+      {
+        "question_number": 19,
+        "text": "Q19.Let\nand\nand\n. Then\nis equal to :\n(1)\n(2)\n(3)\n(4)\n5148\n6084\n4356\n14950\n16 ((sec\u22121 x)2 + (cosec\u22121 x)2)\n24\u03c02\n22\u03c02\n31\u03c02\n18\u03c02\nf : R \u2192R\nf(x + y) = f(x)f(y)\nx, y \u2208R\nf \u2032(0) = 4a\nf\nf \u2032\u2032(x) \u22123af \u2032(x) \u2212f(x) = 0 a > 0\nR = {(x, y) \u22230 \u2264y \u2264f(ax), 0 \u2264x \u22642}\ne2 \u22121\ne2 + 1\ne4 + 1\ne4 \u22121\n(x \u22122\u221a3)2 + y2 = 12\ny2 = 2\u221a3x\n3\u03c0 + 8\n6\u03c0 \u221216\n3\u03c0 \u22128\n6\u03c0 \u22128\n(1, 14)\n(1, \u221212)\n(1, 6)\n24\n5\n25\n6\n144\n5\n288\n5\n\u2211n\nr=1 Tr = (2n\u22121)(2n+1)(2n+3)(2n+5)\n64\nlimn\u2192\u221e\u2211n\nr=1 ( 1\nTr )\n0\n2\n3\n1\n1\n3\nX\n\u03bc\n\u03c32\nX\n64 (\u03bc + \u03c32)\n51\n64\n32\n48\n{1, 2, 3}\n6\n5\n7\n4\nC\nr\n(2, 5)\nC\n(\u03b1, \u03b2)\n3\u03b2 \u22122\u03b1\n10\n15\n12\n14\nA = {1, 2, 3, \u2026 , 10}\nB = { m\nn : m, n \u2208A, m < n\ngcd(m, n) = 1}\nn(B)\n36\n31\n37\n29",
+        "answer": 2
+      },
+      {
+        "question_number": 20,
+        "text": "Q20.Let\nand\nbe three complex numbers on the circle\nwith\nand\n. If\n, then the value of\nis :\n(1)\n(2)\n(3)\n(4)",
+        "answer": 2
+      },
+      {
+        "question_number": 21,
+        "text": "Q21.Let  be a square matrix of order 3 such that\nand\n. Then\nis equal to _______",
+        "answer": 34
+      },
+      {
+        "question_number": 22,
+        "text": "Q22.If\n, then\nis equal to _______",
+        "answer": 2035
+      },
+      {
+        "question_number": 23,
+        "text": "Q23.Let  be the projection vector of\n, on the vector\n. If\n, then the\narea of the parallelogram formed by the vectors  and  is ________",
+        "answer": 16
+      },
+      {
+        "question_number": 24,
+        "text": "Q24.Let the function,\nbe differentiable for all\n, where\n. If the\narea of the region enclosed by\nand the line\nis\n, then the value of\nis\n________",
+        "answer": 34
+      },
+      {
+        "question_number": 25,
+        "text": "Q25.Let\nand\n, be two lines, which intersect at the point . If\nis the foot of perpendicular from the point\non\n, then the value of\nis _________",
+        "answer": 216
+      }
+    ],
+    "Physics": [
+      {
+        "question_number": 26,
+        "text": "Q26.An electron is made to enter symmetrically between two parallel and equally but oppositely charged metal\nplates, each of 10 cm length. The electron emerges out of the electric field region with a horizontal component\nof velocity\n. If the magnitude of the electric field between the plates is\n, then the vertical\ncomponent of velocity of electron is (mass of electron\nand charge of electron\n)\n(1) 0\n(2)\n(3)\n(4)",
+        "answer": 3
+      },
+      {
+        "question_number": 27,
+        "text": "Q27.Given below are two statements : Statement-I : The equivalent emf of two nonideal batteries connected in\nparallel is smaller than either of the two emfs. Statement-II : The equivalent internal resistance of two nonideal\nbatteries connected in parallel is smaller than the internal resistance of either of the two batteries. In the light\nof the above statements, choose the correct answer from the options given below.\n(1) Both Statement-I and Statement-II are false\n(2) Statement-I is false but Statement-II is true\n(3) Both Statement-I and Statement-II are true\n(4) Statement-I is true but Statement-II is false",
+        "answer": 2
+      },
+      {
+        "question_number": 28,
+        "text": "Q28.A uniform circular disc of radius ' R ' and mass ' M ' is rotating about an axis perpendicular to its plane and\npassing through its centre. A small circular part of radius\nis removed from the original disc as shown in\nz1, z2\nz3\n|z| = 1\narg (z1) = \u2212\u03c0\n4 , arg (z2) = 0\narg (z3) = \u03c0\n4\n|z1\u00afz2 + z2\u00afz3 + z3\u00afz1|2 = \u03b1 + \u03b2\u221a2, \u03b1, \u03b2 \u2208Z\n\u03b12 + \u03b22\n24\n29\n41\n31\nA\ndet(A) = \u22122\ndet(3 adj(\u22126 adj(3A))) = 2m+n \u22c53mn, m > n\n4\u00a0m + 2n\n\u22115\nr=0\n11C22r\n2r+2 = m\nn , gcd(m, n) = 1\nm \u2212n\n\u2192c\n\u2192b = \u03bb^i + 4^k, \u03bb > 0\n\u2192a = ^i + 2^j + 2^k\n|\u2192a + \u2192c| = 7\n\u2192b\n\u2192c\nf(x) = {\u22123ax2 \u22122,\nx < 1\na2 + bx,\nx \u2a7e1\nx \u2208R\na > 1, b \u2208R\ny = f(x)\ny = \u221220\n\u03b1 + \u03b2\u221a3, \u03b1, \u03b2 \u2208Z\n\u03b1 + \u03b2\nL1 : x\u22121\n3\n= y\u22121\n\u22121 = z+1\n0\nL2 : x\u22122\n2\n= y\n0 = z+4\n\u03b1 , \u03b1 \u2208R\nB\nP\nA(1, 1, \u22121)\nL2\n26\u03b1(\u00a0PB)2\n106\u00a0m/s\n9.1\u00a0V/cm\n= 9.1 \u00d7 10\u221231\u00a0kg\n= 1.6 \u00d7 10\u221219C\n1 \u00d7 106\u00a0m/s\n16 \u00d7 106\u00a0m/s\n16 \u00d7 104\u00a0m/s\nR/2\nthe figure. Find the moment of inertia of the remaining part of the original disc about the axis as given above.\n(1)\n(2)\n(3)\n(4)",
+        "answer": 4
+      },
+      {
+        "question_number": 29,
+        "text": "Q29.An amount of ice of mass\nand temperature\nis transformed to vapour of temperature\nby\napplying heat. The total amount of work required for this conversion is, (Take, specific heat of ice\n, specific heat of water\n, specific heat of steam\n,\nLatent heat of ice\nand Latent heat of steam\n)\n(1) 3043 J\n(2) 3024 J\n(3) 3003 J\n(4) 3022 J",
+        "answer": 1
+      },
+      {
+        "question_number": 30,
+        "text": "Q30.An electron in the ground state of the hydrogen atom has the orbital radius of\nwhile that for the\nelectron in third excited state is\n. The ratio of the de Broglie wavelengths of electron in the\nexcited state to that in the ground state is\n(1) 3\n(2) 16\n(3) 9\n(4) 4",
+        "answer": 4
+      },
+      {
+        "question_number": 31,
+        "text": "Q31.A bob of mass\nis suspended at a point  by a light string of length  and left to perform vertical motion\n(circular) as shown in figure. Initially, by applying horizontal velocity\nat the point ' A ', the string becomes\nslack when, the bob reaches at the point ' D '. The ratio of the kinetic energy of the bob at the points  and  is\n______ -.\n(1) 1\n(2) 2\n(3) 4\n(4) 3",
+        "answer": 2
+      },
+      {
+        "question_number": 32,
+        "text": "Q32.Given is a thin convex lens of glass (refractive index  ) and each side having radius of curvature . One side\nis polished for complete reflection. At what distance from the lens, an object be placed on the optic axis so that\n7\n32 MR2\n9\n32 MR2\n17\n32 MR2\n13\n32 MR2\n10\u22123\u00a0kg\n\u221210\u2218C\n110\u2218C\n= 2100Jkg\u22121\u00a0K\u22121\n= 4180Jkg\u22121\u00a0K\u22121\n= 1920Jkg\u22121\u00a0K\u22121\n= 3.35 \u00d7 105Jkg\u22121\n= 2.25 \u00d7 106 Jkg\u22121\n5.3 \u00d7 10\u221211\u00a0m\n8.48 \u00d7 10\u221210\u00a0m\nm\nO\nl\nv0\nB\nC\n\u03bc\nR\nthe image gets formed on the object itself ?\n(1)\n(2)\n(3)\n(4)",
+        "answer": 4
+      },
+      {
+        "question_number": 33,
+        "text": "Q33.Which of the following circuits represents a forward biased diode?\nChoose the correct answer from the options given below :\n(1) (A) and (D) only\n(2) (B), (D) and (E) only\n(3) (C) and (E) only\n(4) (B), (C) and (E) only",
+        "answer": 4
+      },
+      {
+        "question_number": 34,
+        "text": "Q34.\nSliding contact of a potentiometer is in the middle of the potentiometer wire having resistance\nas\nshown in the figure. An external resistance of\nis connected via the sliding contact. The electric\ncurrent in the circuit is :\n(1) 0.9 A\n(2) 1.35 A\n(3) 0.3 A\n(4) 1.0 A\nR/\u03bc\nR/(2\u03bc \u22123)\n\u03bcR\nR/(2\u03bc \u22121)\nRp = 1\u03a9\nRe = 2\u03a9",
+        "answer": 4
+      },
+      {
+        "question_number": 35,
+        "text": "Q35.A small point of mass\nis placed at a distance\nfrom the centre '\nof a big uniform solid sphere of mass\nM and radius R . The gravitational force on ' m ' due to M is\n. A spherical part of radius\nis removed\nfrom the big sphere as shown in the figure and the gravitational force on m due to remaining part of M is found\nto be\n. The value of ratio\nis\n(1)\n(2)\n(3)\n(4)",
+        "answer": 1
+      },
+      {
+        "question_number": 36,
+        "text": "Q36.A closed organ and an open organ tube are filled by two different gases having same bulk modulus but\ndifferent densities\nand\n, respectively. The frequency of\nharmonic of closed tube is identical with\nharmonic of open tube. If the length of the closed tube is 10 cm and the density ratio of the gases is\n, then the length of the open tube is :\n(1)\n(2)\n(3)\n(4)",
+        "answer": 4
+      },
+      {
+        "question_number": 37,
+        "text": "Q37.If  is magnetic field and\nis permeability of free space, then the dimensions of\nis\n(1)\n(2)\n(3)\n(4)",
+        "answer": 3
+      },
+      {
+        "question_number": 38,
+        "text": "Q38.A line charge of length\nis kept at the center of an edge\nof a cube\nhaving edge length '\n' as shown in the figure. If the density of line charge is  C per unit length, then the total electric flux through\nall the faces of the cube will be\n. (Take,\nas the free space permittivity)\n(1)\n(2)\n(3)\n(4)",
+        "answer": 4
+      },
+      {
+        "question_number": 39,
+        "text": "Q39.Given below are two statements : Statement I : In a vernier callipers, one vernier scale division is always\nsmaller than one main scale division. Statement II : The vernier constant is given by one main scale division\nmultiplied by the number of vernier scale divisions. In the light of the above statements, choose the correct\nanswer from the options given below.\n(1) Statement I is true but Statement II is false\n(2) Statement I is false but Statement II is true\n(3) Both Statement I and Statement II are false\n(4) Both Statement I and Statement II are true\nm\n2R\nO\u2032\nF1\nR/3\nF2\nF1 : F2\n12 : 11\n11 : 10\n12 : 9\n16 : 9\n\u03c11\n\u03c12\u2032\n9th\n4th\n\u03c11 : \u03c12 = 1 : 16\n15\n7 \u00a0cm\n20\n7 \u00a0cm\n15\n9 \u00a0cm\n20\n9 \u00a0cm\nB\n\u03bc0\n(B/\u03bc0)\nML2\u00a0T\u22122\u00a0A\u22121\nMT\u22122\u00a0A\u22121\nL\u22121\u00a0A\nLT\u22122\u00a0A\u22121\n'\u00a0a\u00a0'\n2\nBC\nABCDEFGH\na\n\u03bb\n\u03f50\n\u03bba\n2\u03f50\n\u03bba\n4\u03f50\n\u03bba\n16\u03f50\n\u03bba\n8\u03f50",
+        "answer": 3
+      },
+      {
+        "question_number": 40,
+        "text": "Q40.The work functions of cesium (Cs) and lithium (Li) metals are 1.9 eV and 2.5 eV , respectively. If we incident\na light of wavelength 550 nm on these two metal surfaces, then photo-electric effect is possible for the case of\n(1) Both Cs and Li\n(2) Neither Cs nor Li\n(3) Cs only\n(4) Li only",
+        "answer": 3
+      },
+      {
+        "question_number": 41,
+        "text": "Q41.Two spherical bodies of same materials having radii 0.2 m and 0.8 m are placed in same atmosphere. The\ntemperature of the smaller body is 800 K and temperature of the bigger body is 400 K . If the energy radiated\nfrom the smaller body is E, the energy radiated from the bigger body is (assume, effect of the surrounding\ntemperature to be negligible),\n(1) 16 E\n(2) E\n(3) 64 E\n(4) 256 E",
+        "answer": 2
+      },
+      {
+        "question_number": 42,
+        "text": "Q42.In the diagram given below, there are three lenses formed. Considering negligible thickness of each of them as\ncompared to\nand\n, i.e., the radii of curvature for upper and lower surfaces of the glass lens, the power\nof the combination is\n(1)\n(2)\n(3)\n(4)",
+        "answer": 4
+      },
+      {
+        "question_number": 43,
+        "text": "Q43.Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).\nAssertion-(A) : If Young's double slit experiment is performed in an optically denser medium than air, then the\nconsecutive fringes come closer. Reason-(R) : The speed of light reduces in an optically denser medium than\nair while its frequency does not change. In the light of the above statements, choose the most appropriate\nanswer from the options given below :\n(1) Both\nand\nare true but\nis not the\ncorrect explanation of\n(2) Both\nand\nare true and\nis the correct\nexplanation of\n(3) (A) is true but (R) is false\n(4)\nis false but (R) is true",
+        "answer": 2
+      },
+      {
+        "question_number": 44,
+        "text": "Q44.A parallel-plate capacitor of capacitance\nis connected to a 100 V power supply. Now the intermediate\nspace between the plates is filled with a dielectric material of dielectric constant\n. Due to the\nintroduction of dielectric material, the extra charge and the change in the electrostatic energy in the capacitor,\nrespectively, are\n(1) 4 mC and 0.2 J\n(2) 8 mC and 2.0 J\n(3) 2 mC and 0.4 J\n(4) 2 mC and 0.2 J\n|R1|\n|R2|\n1\n6 (\n1\n|R1| \u2212\n1\n|R2| )\n\u22121\n6 (\n1\n|R1| +\n1\n|R2| )\n1\n6 (\n1\n|R1| +\n1\n|R2| )\n\u22121\n6 (\n1\n|R1| \u2212\n1\n|R2| )\n(A)\n(R)\n(R)\n(A)\n(A)\n(R)\n(R)\n(A)\n(A)\n40\u03bc\u00a0F\nK = 2",
+        "answer": 1
+      },
+      {
+        "question_number": 45,
+        "text": "Q45.Which of the following resistivity (  )\ntemperature (T) curves is most suitable to be used in wire bound\nstandard resistors?\n(1)\n(2)\n(3)\n(4)",
+        "answer": 4
+      },
+      {
+        "question_number": 46,
+        "text": "Q46.The driver sitting inside a parked car is watching vehicles approaching from behind with the help of his side\nview mirror, which is a convex mirror with radius of curvature\n. Another car approaches him from\nbehind with a uniform speed of\n. When the car is at a distance of 24 m from him, the magnitude of\nthe acceleration of the image of the car in the side view mirror is ' a '. The value of 100 a is _______\n.",
+        "answer": 8
+      },
+      {
+        "question_number": 47,
+        "text": "Q47.Two soap bubbles of radius 2 cm and 4 cm , respectively, are in contact with each other. The radius of\ncurvature of the common surface, in cm , is ______ .",
+        "answer": 4
+      },
+      {
+        "question_number": 48,
+        "text": "Q48.The position vectors of two 1 kg particles, (A) and (B), are given by\nand\n, respectively;\n, where t is time, n and p\nare constants. At\nand velocities\nand\nof the particles are orthogonal to each other.\nAt\n, the magnitude of angular momentum of particle (A) with respect to the position of particle (B) is\n. The value of L is _______ .",
+        "answer": 90
+      },
+      {
+        "question_number": 49,
+        "text": "Q49.Three conductors of same length having thermal conductivity\nand\nare connected as shown in figure.\nArea of cross sections of\nand\nconductor are same and for\nconductor it is double of the\nconductor. The temperatures are given in the figure. In steady state condition, the value of  is _______\n.\n(Given :\n)\n\u03c1\nv/s\nR = 2\u00a0m\n90\u00a0km/hr\nm/s2\n\u2192rA = (\u03b11t2^i + \u03b12t^j + \u03b13t^k)m\n\u2192rB = (\u03b21t^i + \u03b22t2^j + \u03b23t^k)m\n(\u03b11 = 1\u00a0m/s2, \u03b12 = 3nm/s, \u03b13 = 2\u00a0m/s, \u03b21 = 2\u00a0m/s, \u03b22 = \u22121\u00a0m/s2, \u03b23 = 4pm/s)\nt = 1\u00a0s, VA = \u2192VB\n\u2223\n\u2212\n\u2192\n\u2223\u2223\n\u2192VA\n\u2192VB\nt = 1\u00a0s\n\u221aLkgm2\u00a0s\u22121\nk1, k2\nk3\n1st\n2nd\n3rd\n1st\n\u03b8\n\u2218C\nk1 = 60Js\u22121\u00a0m\u22121\u00a0K\u22121, k2 = 120Js\u22121\u00a0m\u22121\u00a0K\u22121, k3 = 135Js\u22121\u00a0m\u22121\u00a0K\u22121",
+        "answer": 40
+      },
+      {
+        "question_number": 50,
+        "text": "Q50.A particle is projected at an angle of\nfrom horizontal at a speed of\n. The height traversed by the\nparticle in the first second is\nand height traversed in the last second, before it reaches the maximum height,\nis\n. The ratio\nis _________ [Take,\n]",
+        "answer": 5
+      }
+    ],
+    "Chemistry": [
+      {
+        "question_number": 51,
+        "text": "Q51.Radius of the first excited state of Helium ion is given as :\nradius of first stationary state of hydrogen\natom.\n(1)\n(2)\n(3)\n(4)",
+        "answer": 2
+      },
+      {
+        "question_number": 52,
+        "text": "Q52.The incorrect statements regarding geometrical isomerism are : (A) Propene shows geometrical isomerism. (B)\nTrans isomer has identical atoms/groups on the opposite sides of the double bond. (C) Cis-but-2-ene has higher\ndipole moment than trans-but-2-ene. (D) 2-methylbut-2-ene shows two geometrical isomers. (E) Trans-isomer\nhas lower melting point than cis isomer. Choose the correct answer from the options given below :\n(1) (A) and (E) Only\n(2) (A), (D) and (E) Only\n(3) (B) and (C) Only\n(4) (C), (D) and (E) Only",
+        "answer": 2
+      },
+      {
+        "question_number": 53,
+        "text": "Q53.A liquid when kept inside a thermally insulated closed vessel at\nwas mechanically stirred from outside.\nWhat will be the correct option for the following thermodynamic parameters ?\n(1)\n(2)\n(3)\n(4)",
+        "answer": 3
+      },
+      {
+        "question_number": 54,
+        "text": "Q54.Which of the following electronegativity order is incorrect?\n(1)\n(2)\n(3)\n(4)",
+        "answer": 4
+      },
+      {
+        "question_number": 55,
+        "text": "Q55.Lanthanoid ions with\nconfiguration are : (A)\n(B)\n(C)\n(D)\n(E)\nChoose the\ncorrect answer from the options given below :\n(1) (A) and (D) only\n(2) (B) and (C) only\n(3) (A) and (B) only\n(4) (B) and (E) only",
+        "answer": 3
+      },
+      {
+        "question_number": 56,
+        "text": "Q56.Given below are two statements : Statement I : One mole of propyne reacts with excess of sodium to liberate\nhalf a mole of\ngas. Statement II : Four g of propyne reacts with\nto liberate\ngas which\noccupies 224 mL at STP. In the light of the above statements, choose the most appropriate answer from the\noptions given below:\n(1) Statement I is incorrect but Statement II is\ncorrect\n(2) Both Statement I and Statement II are correct\n(3) Statement I is correct but Statement II is\nincorrect\n(4) Both Statement I and Statement II are incorrect\n30\u2218\n60\u00a0m/s\nh0\nh1\nh0 : h1\ng = 10\u00a0m/s2\na0 \u2192\nr = 4a0\nr = 2a0\nr = a0\n2\nr = a0\n4\n25\u2218C\n\u0394U < 0, q = 0, w > 0\n\u0394U = 0, q = 0, w = 0\n\u0394U > 0, q = 0, w > 0\n\u0394U = 0, q < 0, w > 0\nMg < Be < B < N\nS < Cl < O < F\nAl < Si < C < N\nAl < Mg < B < N\n4f 7\nEu2+\nGd3+\nEu3+\nTb3+\nSm2+\nH2\nNaNH2\nNH3",
+        "answer": 3
+      },
+      {
+        "question_number": 57,
+        "text": "Q57.\nThe compounds which give positive Fehling's test are : (A)\n(B)\n(C)\n(D)\n(E)\nChoose the correct answer from the options given below :\n(1) (A), (D) and (E) Only\n(2) (C), (D) and (E) Only\n(3) (A), (C) and (D) Only\n(4) (A), (B) and (C) Only",
+        "answer": 2
+      },
+      {
+        "question_number": 58,
+        "text": "Q58.Which of the following electrolyte can be used to obtain\nby the process of electrolysis?\n(1) Dilute solution of sodium sulphate.\n(2) Acidified dilute solution of sodium sulphate.\n(3) Dilute solution of sulphuric acid\n(4) Concentrated solution of sulphuric acid",
+        "answer": 4
+      },
+      {
+        "question_number": 59,
+        "text": "Q59.Given below are two statements : Statement I :\nwill undergo\nreaction though it is a\nprimary halide. Statement II :\nwill not undergo\nreaction very easily though it is a primary halide. In the light of the above statements,\nchoose the most appropriate answer from the options given below :\n(1) Both Statement I and Statement II are incorrect\n(2) Both Statement I and Statement II are correct\n(3) Statement I is incorrect but Statement II is\ncorrect\n(4) Statement I is correct but Statement II is\nincorrect",
+        "answer": 2
+      },
+      {
+        "question_number": 60,
+        "text": "Q60.Which of the following acids is a vitamin?\n(1) Adipic acid\n(2) Ascorbic acid\n(3) Saccharic acid\n(4) Aspartic acid",
+        "answer": 2
+      },
+      {
+        "question_number": 61,
+        "text": "Q61.Match List-I with List-II.\nHOCH2 \u2212CO \u2212(CHOH)3 \u2212CH2 \u2212OH\nH2\u00a0S2O8\nCH3 \u2212O \u2212CH2 \u2212Cl\nSN1\nSN2\nList \u2212I\ncList \u2212II\n(A)\nAl3+ < Mg2+ < Na+ < F\u2212\n(I)\nIonisationEnthalpy\n(B)\nB < C < O < N\n(II)\nMetalliccharacter\n(C)\nB < Al < Mg < K\n(III)\nElectronegativity\n(D)\nSi < P < S < Cl\n(IV )\nIonicradii\nChoose the correct answer from the options given below :\n(1) (A)-(IV), (B)-(I), (C)-(II), (D)-(III)\n(2) (A)-(IV), (B)-(I), (C)- (III), (D)-(II)\n(3) (A)-(III), (B)-(IV), (C)- (II), (D)-(I)\n(4) (A)-(II), (B)-(III), (C)-(IV), (D)-(I)",
+        "answer": 1
+      },
+      {
+        "question_number": 62,
+        "text": "Q62.Which of the following statement is not true for radioactive decay?\n(1) Decay constant increases with increase in\ntemperature.\n(2) Amount of radioactive substance remained after\nthree half lives is\nth of original amount.\n(3) Decay constant does not depend upon\ntemperature.\n(4) Half life is\ntimes of\n.",
+        "answer": 1
+      },
+      {
+        "question_number": 63,
+        "text": "Q63.\nThe products formed in the following reaction sequence are :\n(1)\n,\n(2)\n,\n(3)\n,\n(4)",
+        "answer": 3
+      },
+      {
+        "question_number": 64,
+        "text": "Q64.How many different stereoisomers are possible for the given molecule?\n(1)\n(2)\n(3)\n(4)",
+        "answer": 3
+      },
+      {
+        "question_number": 65,
+        "text": "Q65.A vessel at 1000 K contains\nwith a pressure of 0.5 atm . Some of\nis converted into CO on addition\nof graphite. If total pressure at equilibrium is 0.8 atm , then Kp is :\n(1) 1.8 atm\n(2) 0.3 atm\n(3) 3 atm\n(4) 0.18 atm",
+        "answer": 1
+      },
+      {
+        "question_number": 66,
+        "text": "Q66.A solution of aluminium chloride is electrolysed for 30 minutes using a current of 2 A . The amount of the\naluminium deposited at the cathode is [Given : molar mass of aluminium and chlorine are\nand\nrespectively. Faraday constant\n(1) 1.660 g\n(2) 0.336 g\n(3) 0.441 g\n(4) 1.007 g\n1\n8\nln 2\n1\nrate constant\nCH3 \u2212CHO\nCH3 \u2212COOH\nCH3 \u2212CHO\n2\n1\n4\n3\nCO2\nCO2\n27\u00a0g\u00a0mol\u22121\n35.5\u00a0g\u00a0mol\u22121\n= 96500Cmol\u22121]",
+        "answer": 2
+      },
+      {
+        "question_number": 67,
+        "text": "Q67.\nThe IUPAC name of the following compound is :\n(1) Methyl-6-carboxy-2,5-dimethylhexanoate.\n(2) 2-Carboxy-5-methoxycarbonylhexane.\n(3) 6-Methoxycarbonyl-2,5-dimethylhexanoic acid. (4) Methyl-5-carboxy-2-methylhexanoate.",
+        "answer": 3
+      },
+      {
+        "question_number": 68,
+        "text": "Q68.In which of the following complexes the CFSE,\nwill be equal to zero?\n(1)\n(2)\n(3)\n(4)",
+        "answer": 4
+      },
+      {
+        "question_number": 69,
+        "text": "Q69.Arrange the following solutions in order of their increasing boiling points. (i)\n(ii)\nUrea\n(iii)\n(iv)\n(1) (i) < (ii) < (iii) < (iv)\n(2) (iv) < (iii) < (i) < (ii)\n(3) (ii) < (i\niii) < (iv)\n(4) (ii) < (i) < (iii) < (iv)",
+        "answer": 4
+      },
+      {
+        "question_number": 70,
+        "text": "Q70.From the magnetic behaviour of\n(paramagnetic) and\n(diamagnetic), choose the correct\ngeometry and oxidation state.\n(1)\n, tetrahedral\n,\nsquare planar\n(2)\n:\n, square planar\n, square planar\n(3)\n, tetrahedral\n,\ntetrahedral\n(4)\n, tetrahedral\n,\nsquare planar",
+        "answer": 3
+      },
+      {
+        "question_number": 71,
+        "text": "Q71.The number of molecules/ions that show linear geometry among the following is ________",
+        "answer": 6
+      },
+      {
+        "question_number": 72,
+        "text": "Q72.\nThe molecule A changes into its isomeric form B by following a first order kinetics at a temperature\nof 1000 K . If the energy barrier with respect to reactant energy for such isomeric transformation is\nand the frequency factor is\n, the time required for\nmolecules of A to become  is\n_________ picoseconds (nearest integer).",
+        "answer": 69
+      },
+      {
+        "question_number": 73,
+        "text": "Q73.\nConsider the following sequence of reactions :\nMolar mass of the product formed\nis _______\n.",
+        "answer": 154
+      },
+      {
+        "question_number": 74,
+        "text": "Q74.Some\ngas was kept in a sealed container at a pressure of 1 atm and at 273 K . This entire amount of\ngas was later passed through an aqueous solution of\n. The excess unreacted\nwas later\nneutralized with 0.1 M of 40 mL HCl . If the volume of the sealed container of\nwas , then  is ________\n(nearest integer). [Given : The entire amount of\nreacted with exactly half the initial amount of\npresent in the aqueous solution.]\n\u0394o\n[Fe(en)3]Cl3\nK4 [Fe(CN)6]\n[Fe(NH3)6]Br2\nK3 [Fe(SCN)6]\n10\u22124M\u00a0NaCl\n10\u22124M\n10\u22123M\u00a0NaCl\n10\u22122M\u00a0NaCl\n) \u2261(\n[NiCl4]2\u2212\n[Ni(CO)4]\n[NiCl4]2\u2212: NiII\n[Ni(CO)4] : NiII\n[NiCl4]2\u2212\nNiII\n[Ni(CO)4] : Ni(0)\n[NiCl4]2\u2212: NiII\n[Ni(CO)4] : Ni(0)\n[NiCl4]2\u2212: Ni(0)\n[Ni(CO)4] : Ni(0)\nSO2, BeCl2, CO2, \u00a0N\u2212\n3 , NO2, \u00a0F2O, XeF2, NO+\n2 , I\u2212\n3 , O3\nA \u2192\u00a0B\n191.48\u00a0kJ\u00a0mol\u22121\n1020\n50%\nB\n[R = 8.314\u00a0J\u00a0K\u22121\u00a0mol\u22121]\n(A)\ngmol\u22121\nCO2\nCO2\nCa(OH)2\nCa(OH)2\nCO2\nx\nx\ncm3\nCO2(\u00a0g)\nCa(OH)2",
+        "answer": 45
+      },
+      {
+        "question_number": 75,
+        "text": "Q75.In Carius method for estimation of halogens, 180 mg of an organic compound produced 143.5 mg of AgCl .\nThe percentage composition of chlorine in the compound is _______ \\%. (Given : molar mass in\nof\n)\ngmol\u22121\nAg : 108, Cl : 35.5",
+        "answer": 20
+      }
+    ]
+  },
+  "answer_keys": {
+    "1": 4,
+    "2": 3,
+    "3": 2,
+    "4": 1,
+    "5": 4,
+    "6": 2,
+    "7": 3,
+    "8": 1,
+    "9": 1,
+    "10": 1,
+    "11": 2,
+    "12": 1,
+    "13": 2,
+    "14": 4,
+    "15": 2,
+    "16": 4,
+    "17": 2,
+    "18": 2,
+    "19": 2,
+    "20": 2,
+    "21": 34,
+    "22": 2035,
+    "23": 16,
+    "24": 34,
+    "25": 216,
+    "26": 3,
+    "27": 2,
+    "28": 4,
+    "29": 1,
+    "30": 4,
+    "31": 2,
+    "32": 4,
+    "33": 4,
+    "34": 4,
+    "35": 1,
+    "36": 4,
+    "37": 3,
+    "38": 4,
+    "39": 3,
+    "40": 3,
+    "41": 2,
+    "42": 4,
+    "43": 2,
+    "44": 1,
+    "45": 4,
+    "46": 8,
+    "47": 4,
+    "48": 90,
+    "49": 40,
+    "50": 5,
+    "51": 2,
+    "52": 2,
+    "53": 3,
+    "54": 4,
+    "55": 3,
+    "56": 3,
+    "57": 2,
+    "58": 4,
+    "59": 2,
+    "60": 2,
+    "61": 1,
+    "62": 1,
+    "63": 3,
+    "64": 3,
+    "65": 1,
+    "66": 2,
+    "67": 3,
+    "68": 4,
+    "69": 4,
+    "70": 3,
+    "71": 6,
+    "72": 69,
+    "73": 154,
+    "74": 45,
+    "75": 20
+  }
+}
